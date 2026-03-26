@@ -1,0 +1,51 @@
+{
+  "info": {
+    "_postman_id": "399493d2-8da5-443f-a555-a478addae98a",
+    "name": "RetailSync Integration Testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53367924",
+    "_collection_link": "https://go.postman.co/collection/53367924-399493d2-8da5-443f-a555-a478addae98a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Inventory Sync",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Order Success",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Order Failure",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Inventory Health",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "reconciliation report",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
